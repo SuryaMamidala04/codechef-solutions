@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-class Codechef {
+class FLOW001 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int t = sc.nextInt();
@@ -9,5 +9,6 @@ class Codechef {
             int b = sc.nextInt();
             System.out.println(a + b);
         }
+        sc.close();
     }
 }
