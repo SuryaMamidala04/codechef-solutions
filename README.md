@@ -6,8 +6,7 @@ A structured collection of my **CodeChef** practice problems and contest submiss
 
 | Folder | Purpose | Files Included |
 | :--- | :--- | :--- |
-| `beginner/` | Practice drills grouped by rating progression | `START01.java`, `FLOW001.java`, `AGELIMIT.java`, `WATERCONS.java`, `FIT.java`, `GDTURN.java`, `BIRYANI.java`, `ATM.java`, `BULLBEAR.java`, `HOTCOLD.java`, `OFFICE.java`, `JASSIGNMENTS.java`, `DISCNT.java`, `AVGPROBLEM.java`, `EXAMCHEF.java`, `AMR15A.java`, `WATERFILLING.java`, `MINPIZZA.java` |
-| `contest-solutions/STARTERS270/` | Post-contest submissions (uploaded after contest ends) | `BrokenKeys.java`, `ShootingStreak.java`, `SumofDistances.java`, `TwoCoupons.java` |
+| `beginner/` | Practice drills grouped by rating progression | `START01.java`, `FLOW001.java`, `AGELIMIT.java`, `WATERCONS.java`, `FIT.java`, `GDTURN.java`, `BIRYANI.java`, `ATM.java`, `BULLBEAR.java`, `HOTCOLD.java`, `OFFICE.java`, `JASSIGNMENTS.java`, `DISCNT.java`, `AVGPROBLEM.java`, `EXAMCHEF.java`, `AMR15A.java`, `WATERFILLING.java`, `MINPIZZA.java`, `MINCARS.java`, `JENGA.java`, `DISCUS.java`, `POLTHIEF.java`, `FLIPCARDS.java` |
 
 ---
 
@@ -33,6 +32,11 @@ A structured collection of my **CodeChef** practice problems and contest submiss
 | 16 | `AMR15A` | 500–600 | [`beginner/AMR15A.java`](beginner/AMR15A.java) |
 | 17 | `WATERFILLING` | 500–600 | [`beginner/WATERFILLING.java`](beginner/WATERFILLING.java) |
 | 18 | `MINPIZZA` | 500–600 | [`beginner/MINPIZZA.java`](beginner/MINPIZZA.java) |
+| 19 | `MINCARS` | 600–700 | [`beginner/MINCARS.java`](beginner/MINCARS.java) |
+| 20 | `JENGA` | 600–700 | [`beginner/JENGA.java`](beginner/JENGA.java) |
+| 21 | `DISCUS` | 600–700 | [`beginner/DISCUS.java`](beginner/DISCUS.java) |
+| 22 | `POLTHIEF` | 600–700 | [`beginner/POLTHIEF.java`](beginner/POLTHIEF.java) |
+| 23 | `FLIPCARDS` | 600–700 | [`beginner/FLIPCARDS.java`](beginner/FLIPCARDS.java) |
 
 ---
 
