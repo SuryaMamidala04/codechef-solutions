@@ -40,6 +40,17 @@ A structured collection of my **CodeChef** practice problems and contest submiss
 
 ---
 
+
+## 🔄 Workflow
+
+| Step | Action |
+| :-: | :--- |
+| 1 | Solve and get **Accepted** on CodeChef. |
+| 2 | Save the `.java` file inside `beginner/` or `contest-solutions/<CONTEST_NAME>/` with a short comment header. |
+| 3 | Create a feature branch (`add/...`), stage only the new files and `README.md`, commit, push, and merge via Pull Request. |
+| 4 | Sync local `main` before starting the next batch. |
+
+
 ## 🏆 Contest Solutions
 
 > *Note: Contest solutions are only pushed after the live contest concludes.*
@@ -55,11 +66,10 @@ A structured collection of my **CodeChef** practice problems and contest submiss
 
 ---
 
-## 🔄 Workflow
+### STARTERS271
 
-| Step | Action |
-| :-: | :--- |
-| 1 | Solve and get **Accepted** on CodeChef. |
-| 2 | Save the `.java` file inside `beginner/` or `contest-solutions/<CONTEST_NAME>/` with a short comment header. |
-| 3 | Create a feature branch (`add/...`), stage only the new files and `README.md`, commit, push, and merge via Pull Request. |
-| 4 | Sync local `main` before starting the next batch. |
+| # | Problem | File |
+| :-: | :--- | :--- |
+| 1 | Short Year | [`contest-solutions/STARTERS271/ShortYear.java`](contest-solutions/STARTERS271/ShortYear.java) |
+| 2 | Double Scan | [`contest-solutions/STARTERS271/DoubleScan.java`](contest-solutions/STARTERS271/DoubleScan.java) |
+| 3 | Bonus Question | [`contest-solutions/STARTERS271/BonusQuestion.java`](contest-solutions/STARTERS271/BonusQuestion.java) |
